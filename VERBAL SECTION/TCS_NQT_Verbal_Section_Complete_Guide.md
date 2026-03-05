@@ -9,10 +9,10 @@
 | 🔴 **#1** | **Reading Comprehension** DONE
 | 🔴 **#2** | **Synonyms & Antonyms**   DONE
 | 🟠 **#3** | **Sentence Completion/Fill in the Blanks**  DONE
-| 🟠 **#4** | **Error Spotting/Sentence Correction** 
-| 🟠 **#5** | **Para Jumbles/Sentence Rearrangement** 
+| 🟠 **#4** | **Error Spotting/Sentence Correction**  DONE
+| 🟠 **#5** | **Para Jumbles/Sentence Rearrangement** DONE
 | 🟡 **#6** | **One Word Substitution**  DONE
-| 🟡 **#7** | **Idioms & Phrases** 
+| 🟡 **#7** | **Idioms & Phrases**  DONE 
 | 🟢 **#8** | **Analogy & Odd One Out**  
 | 🟢 **#9** | **Active-Passive Voice**  
 | 🟢 **#10** | **Direct-Indirect Speech**  

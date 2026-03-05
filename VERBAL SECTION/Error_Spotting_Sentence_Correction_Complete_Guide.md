@@ -278,7 +278,7 @@ C) She don't knew the answer   D) No correction required
 
 ### 🟠 RULE 4: PREPOSITION ERRORS (10%)
 
-#### Must-Know Fixed Prepositions:
+#### Must-Know Fixed Prepositions:  
 
 | ❌ Wrong | ✅ Correct | Rule |
 |---------|-----------|------|
@@ -286,16 +286,16 @@ C) She don't knew the answer   D) No correction required
 | differ with | differ **from** | differ FROM something |
 | similar with | similar **to** | similar TO something |
 | prefer than | prefer **to** | prefer X TO Y |
-| angry on | angry **with** (person) | angry WITH person |
-| angry on | angry **at** (thing) | angry AT thing/situation |
 | consist in | consist **of** | consist OF parts |
 | depend upon | depend **on** | depend ON (both ok, "on" preferred) |
-| die from | die **of** | die OF disease |
-| married with | married **to** | married TO someone |
 | superior than | superior **to** | superior TO (no "than" ever!) |
 | inferior than | inferior **to** | inferior TO |
 | senior than | senior **to** | senior TO |
 | junior than | junior **to** | junior TO |
+| angry on | angry **with** (person) | angry WITH person |
+| angry on | angry **at** (thing) | angry AT thing/situation |
+| die from | die **of** | die OF disease |
+| married with | married **to** | married TO someone |
 
 **TCS Favorite Trap:** Using "than" with superior/inferior/senior/junior → ALWAYS "to"!
 
@@ -321,7 +321,7 @@ C) She don't knew the answer   D) No correction required
 
 ---
 
-### 🟠 RULE 5: PRONOUN ERRORS (8%)
+### 🟠 RULE 5: PRONOUN ERRORS (8%) 
 
 #### 5A. Pronoun must agree with its antecedent
 
@@ -504,7 +504,7 @@ If + present simple, ... will + V1
 TYPE 2 (Unlikely/Hypothetical - Present):
 If + past simple, ... would + V1
 ✅ If I were rich, I would travel the world.
-❌ If I was rich... (Always "were" in hypothetical)
+❌ If I was rich... (Always "were" in hypothetical).
 
 TYPE 3 (Impossible - Past):
 If + past perfect, ... would have + V3
@@ -804,32 +804,3 @@ If no error found after 30 sec → Mark "No error" and move on
 ```
 
 ---
-
-## 📅 5-DAY MASTERY PLAN
-
-| Day | Rules to Learn | Practice |
-|-----|---------------|---------|
-| **Day 1** | Rule 1 (Subject-Verb) + Rule 2 (Tenses) | Q1-Q7 from this file |
-| **Day 2** | Rule 3 (Articles) + Rule 4 (Prepositions) | Q8-Q10, Q15-Q16 |
-| **Day 3** | Rule 5 (Pronouns) + Rule 6 (Redundancy) + Rule 7 (Comparison) | Q11-Q13, Q18 |
-| **Day 4** | Rule 8 (Parallelism) + Rule 9 (Modifiers) + Rule 10 (Conditionals) | Q14, Q19-Q20, Q26 |
-| **Day 5** | Full revision + Solve all 30 questions + TCS Traps table | Complete file |
-
----
-
-## 💡 GOLDEN RULES
-
-```
-1. Subject-Verb Agreement alone = 30% of errors. Master it FIRST.
-2. "Since" vs "For" and Past Perfect = most common tense traps.
-3. Article errors are the EASIEST to spot — just check the sound.
-4. superior/inferior/senior/junior → always TO, never THAN.
-5. TCS loves redundancy traps: return back, revert back, repeat again.
-6. Run the 10-point checklist on EVERY sentence — error will pop out.
-7. "No error" is valid ~15% of the time — don't overthink.
-8. 30 seconds max → find it or move on.
-```
-
----
-
-**Start with Rule 1 (Subject-Verb Agreement) TODAY — it covers 30% of all error spotting questions!** 🎯

@@ -601,14 +601,14 @@ D) professional... disturbed
 | Capable | **of** | Capable of winning |
 | Fond | **of** | Fond of music |
 | Grateful | **for/to** | Grateful for help / grateful to you |
-| Indifferent | **to** | Indifferent to criticism |
 | Succeed | **in** | Succeed in life |
-| Refrain | **from** | Refrain from smoking |
-| Insist | **on** | Insist on quality |
-| Prone | **to** | Prone to errors |
-| Object | **to** | Object to the proposal |
-| Approve | **of** | Approve of the decision |
 | Complain | **about** | Complain about the service |
+| Refrain | **from** | Refrain from smoking |
+| Indifferent | **to** | Indifferent to criticism |
+| Approve | **of** | Approval of the project |
+| Prone | **to** | Prone to errors |
+| Object | **to** | Object to the proposal | 
+| Insist | **on** | Insist on quality |
 
 ---
 
